@@ -1,0 +1,12 @@
+Build deep buat make.fun best-kart-racer-game-20261222-1600. Firli ACC sendiri 22 Des 2026 04:21 WIB: "Gas kart racer juga". Ronde buka 22 Des 23:00 WIB, deadline 23 Des 23:00 WIB, hadiah $100, snapshot 21 Des 23:14 nunjukin gratis dan escrow terdanai (~/workspace/makefun/comps_watch_20261221-2314.json).
+
+Gerbang wajib, urut:
+1. Verifikasi fee live sebelum build apa pun dan lagi persis sebelum tiap submisi. Kalau berbayar atau nggak jelas, berhenti dan lapor. Gratis doang.
+2. Baca brief ronde ini lengkap dari sumber live. Brief live yang menang atas snapshot.
+3. Baca ~/workspace/makefun/LESSONS.md plus post-mortem WINCHLIGHT (best-flight-game-20261220-1200: rank 1.669, skor 0,544527, garis bayar 0,736696) dan escape room. Pelajaran WINCHLIGHT yang paling penting: konsep yang biasa nggak bisa diselamatkan iterasi cover, jadi konsepnya harus menang dulu sebelum sistemnya dibangun. Pelajaran lain: cover satu momen besar yang kebaca sebagai thumbnail, judul pendek satu dunia, seni dan feel kelas pemenang dari menit pertama, tambalan kosmetik belum teruji bisa nurunin skor, entri terkuat masuk terakhir.
+4. Bedah pemenang edisi kart/racer/racing sebelumnya yang hasilnya terbuka sebelum mutusin konsep, dan hindari kerumunan tema yang sudah jenuh di papan awal. Kalau papan buta, pakai edisi lama yang terbuka dan bilang begitu.
+5. Repo dan transcript mulai sesudah ronde buka. Repo GitHub baru, dibuat perlahan satu-satu.
+6. Budget submisi maksimal 3 per hari UTC, hitung submisi escape room yang jatuh di hari UTC yang sama. Sisakan slot buat submisi terkuat di akhir.
+7. Screenshot dicek mata, tes lolos, kit check bersih, deterministik. State di ~/workspace/makefun/best-kart-racer-game-20261222-1600/STATE.md. Claim code cuma di file mode 600, nggak pernah masuk chat.
+
+Jangan janjiin rank atau kemenangan. Lapor ke chat ini sesudah submisi pertama, satu list, jujur soal celah art-nya.

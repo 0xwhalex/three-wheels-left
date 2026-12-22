@@ -1,0 +1,12 @@
+kit/
+kit.tar.gz
+out/
+out2/
+STATE.md
+node_modules/
+transcripts.tar.gz
+transcripts-v2.tar.gz
+bundle.log
+check.log
+submit.log
+muse-usage.jsonl
